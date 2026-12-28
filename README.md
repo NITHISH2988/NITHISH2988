@@ -12,6 +12,11 @@ I like exploring less-traveled technical areas and putting time into quality pro
 Document Q&A / RAG workspace with a FastAPI engine, Docker packaging, and CI that runs Ruff, pytest, and pip-audit. On a 60-query local MiniLM set, hybrid retrieval scored Recall@3 0.920 and MRR@3 0.753.  
 Live: [studybuddy.esper.in](https://studybuddy.esper.in)
 
+### [TraceForge]
+
+OpenTelemetry-native observability, deterministic chaos testing, and browser-local WebGPU triage for AI agents. Records nested spans with 30.7 µs median SDK overhead, exports over OTLP to Jaeger, and lifts task success from 53.2% to 94.4% (83.0% failure recovery) across 800 fault-injected runs. Ships with a sub-millisecond failure classifier (0.0068 ms p95), counterfactual replay, and a CSP-hardened WebGPU/IndexedDB runbook copilot backed by 92.3% test coverage and CodeQL CI.
+Repo: (https://github.com/NITHISH2988/traceforge)
+
 ### [Esper](https://github.com/NITHISH2988/Kiln)
 Browser-based code compiler for 33+ languages. Each workspace opens with a runnable example and shows program output or compiler diagnostics.  
 Live: [www.esper.in](https://www.esper.in)
